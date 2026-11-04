@@ -3,4 +3,4 @@
 
 <img width="520" height="708" alt="Image" src="https://github.com/user-attachments/assets/ce571621-b160-427a-8f41-4a101782301f" />
 
-art by me
+tranh tôi vẽ vợ tôi
